@@ -8,7 +8,7 @@ export type AppConfig = {
   isNew?: boolean;
 };
 
-export const APP_CATEGORIES = ['全部', '财务工具', '效率工具', '开发辅助', '休闲小游戏'] as const;
+export const APP_CATEGORIES = ['全部', '财务工具', '效率工具', '开发辅助', '休闲小游戏', '生活记录'] as const;
 
 export type Category = typeof APP_CATEGORIES[number];
 
@@ -28,6 +28,14 @@ export const MY_APPS: AppConfig[] = [
     description: '免安装的极速排版与发文工具，支持微信公众号排版与图文卡片设计。',
     icon: 'Share2',
     url: 'https://cross-publisher.vercel.app/',
+  },
+  {
+    id: 'travel-timeline',
+    name: '旅行时光机',
+    category: '生活记录',
+    description: '记录旅行路线和详细攻略的时间轴网站，留住每一次出发的美好回忆。',
+    icon: 'Compass',
+    url: 'https://travel-timeline-mu.vercel.app/',
   },
 ];
 
