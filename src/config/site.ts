@@ -20,7 +20,6 @@ export const MY_APPS: AppConfig[] = [
     description: '便捷的房贷计算与明细规划工具，支持多种贷款模式。',
     icon: 'Calculator',
     url: 'https://pocket-abacus-h5.vercel.app/',
-    isNew: true,
   },
   {
     id: 'cross-publisher',
@@ -29,7 +28,6 @@ export const MY_APPS: AppConfig[] = [
     description: '免安装的极速排版与发文工具，支持微信公众号排版与图文卡片设计。',
     icon: 'Share2',
     url: 'https://cross-publisher.vercel.app/',
-    isNew: true,
   },
 ];
 
