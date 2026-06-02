@@ -22,6 +22,15 @@ export const MY_APPS: AppConfig[] = [
     url: 'https://pocket-abacus-h5.vercel.app/',
     isNew: true,
   },
+  {
+    id: 'cross-publisher',
+    name: '多平台发布中心',
+    category: '效率工具',
+    description: '免安装的极速排版与发文工具，支持微信公众号排版与图文卡片设计。',
+    icon: 'Share2',
+    url: 'https://cross-publisher.vercel.app/',
+    isNew: true,
+  },
 ];
 
 export const siteConfig = {
